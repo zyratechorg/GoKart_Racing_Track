@@ -107,62 +107,7 @@
         </div>
       </div>
 
-      <!-- Hero Live Telemetry Overlay -->
-      <div class="telemetry-overlay glass-card">
-        <div
-          style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; border-bottom: 2px solid var(--color-glow); padding-bottom: 8px; width: 100%; gap: 10px;">
-          <span class="font-telemetry" style="color: var(--color-glow); font-size: 0.85rem; font-weight: 550;">LIVE
-            TELEMETRY</span>
-          <span
-            style="font-size: 0.65rem; padding: 2px 6px; background: rgba(0,225,109,0.2); border: 1px solid #00E16D; border-radius: 4px; color: #00E16D; text-transform: uppercase;">Active</span>
-        </div>
-        <div class="telemetry-row">
-          <span class="telemetry-label">G-Force</span>
-          <span class="telemetry-value" id="telemetry-gforce">1.84 G</span>
-        </div>
-        <div class="telemetry-row">
-          <span class="telemetry-label">Engine Speed</span>
-          <span class="telemetry-value" id="telemetry-rpm">8240 RPM</span>
-        </div>
 
-        <!-- Throttle & Brake visual meters -->
-        <div style="margin-bottom: 15px;">
-          <div
-            style="display: flex; justify-content: space-between; font-size: 0.75rem; text-transform: uppercase; margin-bottom: 4px;">
-            <span class="telemetry-label">Throttle</span>
-            <span id="telemetry-throttle" style="color: #00E16D; font-weight: 550;">88%</span>
-          </div>
-          <div style="width: 100%; height: 4px; background: #222; border-radius: 2px;">
-            <div id="telemetry-throttle-bar"
-              style="width: 88%; height: 100%; background: #00E16D; border-radius: 2px; transition: width 0.3s ease;">
-            </div>
-          </div>
-        </div>
-        <div style="margin-bottom: 20px;">
-          <div
-            style="display: flex; justify-content: space-between; font-size: 0.75rem; text-transform: uppercase; margin-bottom: 4px;">
-            <span class="telemetry-label">Brake Pressure</span>
-            <span id="telemetry-brake" style="color: var(--color-primary); font-weight: 550;">5%</span>
-          </div>
-          <div style="width: 100%; height: 4px; background: #222; border-radius: 2px;">
-            <div id="telemetry-brake-bar"
-              style="width: 5%; height: 100%; background: var(--color-primary); border-radius: 2px; transition: width 0.3s ease;">
-            </div>
-          </div>
-        </div>
-
-        <!-- Speedometer dials -->
-        <div class="speedometer-container">
-          <svg class="speedometer-svg">
-            <circle class="speedometer-track" cx="75" cy="75" r="50" />
-            <circle class="speedometer-fill" data-max-speed="65" cx="75" cy="75" r="50" />
-          </svg>
-          <div class="speedometer-text">
-            <div class="speed-number">55</div>
-            <div class="speed-unit">MPH</div>
-          </div>
-        </div>
-      </div>
     </section>
 
     <!-- 2. FEATURED TRACK ZONES -->
@@ -464,7 +409,7 @@
         <h2 style="font-size: 2.2rem; margin-bottom: 15px;">READY TO CLAIM THE APEX?</h2>
         <p style="color: var(--color-text-muted); max-width: 600px; margin: 0 auto 35px;">Reserve your race slot today.
           Fast-track queue access, choose your speed tier, and log in to track your personal performance telemetry.</p>
-        <a href="book.html" class="btn-cta btn-primary pulse-anim" style="padding: 15px 45px; height: auto;">BOOK YOUR
+        <a href="book.html" class="btn-cta btn-primary pulse-anim" style="padding: 15px 45px; height: auto; display: inline-flex; justify-content: center; max-width: 350px; margin: 0 auto;">BOOK YOUR
           RACE NOW</a>
       </div>
     </section>
